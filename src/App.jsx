@@ -4,6 +4,7 @@ import { TopBar } from './components/layout/TopBar';
 import { Header } from './components/layout/Header';
 import { MobileMenu } from './components/layout/MobileMenu';
 import { HeroSection } from './components/hero/HeroSection';
+import { WarrantyBrandsSection } from './components/brands/WarrantyBrandsSection';
 import { BrandGrid } from './components/brands/BrandGrid';
 import { ServicesSection } from './components/services/ServicesSection';
 import { BookingForm } from './components/booking/BookingForm';
@@ -48,6 +49,7 @@ export function App() {
       {/* Main Content */}
       <main className="flex-1">
         <HeroSection />
+        <WarrantyBrandsSection />
         <BrandGrid />
         <ServicesSection />
         <BookingForm onToast={addToast} />

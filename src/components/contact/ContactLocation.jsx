@@ -114,7 +114,7 @@ export function ContactLocation() {
           <div className="lg:col-span-6 h-full min-h-[380px] rounded-2xl overflow-hidden border border-[var(--border-glass)] shadow-2xl bg-[var(--bg-card)]">
             <iframe
               className="w-full h-full min-h-[380px] border-0"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2134.428410291946!2d14.1539113!3d57.7718001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x465a6de9e0e5a555%3A0x8e8a8b8b8b8b8b8b!2sIndustrigatan%2010%2C%20553%2002%20J%C3%B6nk%C3%B6ping!5e0!3m2!1ssv!2sse!4v1700000000000!5m2!1ssv!2sse"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2128.625796352616!2d14.1609782!3d57.7567767!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x465a7274865d9daf%3A0xea01961d23f4eb2e!2sElverktygsservice%20i%20J%C3%B6nk%C3%B6ping%20AB!5e0!3m2!1ssv!2sse!4v1700000000000!5m2!1ssv!2sse"
               allowFullScreen=""
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"

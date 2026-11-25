@@ -1,9 +1,9 @@
 import React, { useState } from 'react';
 import { Newspaper, ExternalLink } from 'lucide-react';
-import { facebookPosts, instagramPosts } from '../../data/socialData';
+import { facebookPosts } from '../../data/socialData';
 
 export function SocialSection() {
-  const [activeTab, setActiveTab] = useState('facebook'); // 'facebook' | 'instagram'
+  const [activeTab, setActiveTab] = useState('instagram'); // 'instagram' | 'facebook'
 
   return (
     <section className="py-16 md:py-24 bg-gradient-to-b from-transparent via-sky-500/[0.015] to-transparent">
@@ -53,20 +53,6 @@ export function SocialSection() {
         {/* Tab Switcher */}
         <div className="flex items-center justify-center gap-2 mb-10">
           <button
-            onClick={() => setActiveTab('facebook')}
-            className={`flex items-center gap-2 px-5 py-2 rounded-xl text-xs font-bold transition ${
-              activeTab === 'facebook'
-                ? 'bg-amber-500 text-slate-950 shadow-md shadow-amber-500/20'
-                : 'bg-[var(--bg-card)] border border-[var(--border-glass)] text-[var(--text-muted)] hover:text-[var(--text-main)]'
-            }`}
-          >
-            <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
-              <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H7.5v-3H10V9.5C10 7.01 11.49 5.65 13.75 5.65c1.08 0 2.25.19 2.25.19v2.47h-1.27c-1.23 0-1.62.77-1.62 1.56V12h2.78l-.44 3h-2.34v6.8c4.56-.93 8-4.96 8-9.8z" />
-            </svg>
-            <span>Facebook Inlägg</span>
-          </button>
-
-          <button
             onClick={() => setActiveTab('instagram')}
             className={`flex items-center gap-2 px-5 py-2 rounded-xl text-xs font-bold transition ${
               activeTab === 'instagram'
@@ -81,6 +67,28 @@ export function SocialSection() {
             </svg>
             <span>Instagram Galleri</span>
           </button>
+
+          <button
+            onClick={() => setActiveTab('facebook')}
+            className={`flex items-center gap-2 px-5 py-2 rounded-xl text-xs font-bold transition ${
+              activeTab === 'facebook'
+                ? 'bg-amber-500 text-slate-950 shadow-md shadow-amber-500/20'
+                : 'bg-[var(--bg-card)] border border-[var(--border-glass)] text-[var(--text-muted)] hover:text-[var(--text-main)]'
+            }`}
+          >
+            <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
+              <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H7.5v-3H10V9.5C10 7.01 11.49 5.65 13.75 5.65c1.08 0 2.25.19 2.25.19v2.47h-1.27c-1.23 0-1.62.77-1.62 1.56V12h2.78l-.44 3h-2.34v6.8c4.56-.93 8-4.96 8-9.8z" />
+            </svg>
+            <span>Facebook Inlägg</span>
+          </button>
+        </div>
+
+        {/* Elfsight Instagram Feed */}
+        <div className={activeTab === 'instagram' ? 'animate-slide-in' : 'hidden'}>
+          <div
+            className="elfsight-app-e261b458-434b-4905-9f81-64a77a00d02f"
+            data-elfsight-app-lazy
+          />
         </div>
 
         {/* Facebook Grid */}
@@ -120,50 +128,6 @@ export function SocialSection() {
                   className="inline-flex items-center gap-1.5 text-xs font-bold text-amber-500 hover:text-amber-400 transition pt-2"
                 >
                   <span>Visa på Facebook</span>
-                  <ExternalLink className="w-3.5 h-3.5" />
-                </a>
-              </div>
-            ))}
-          </div>
-        )}
-
-        {/* Instagram Grid */}
-        {activeTab === 'instagram' && (
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto animate-slide-in">
-            {instagramPosts.map((post) => (
-              <div
-                key={post.id}
-                className="card-panel rounded-2xl p-5 flex flex-col justify-between hover:-translate-y-1 transition duration-300 shadow-xl"
-              >
-                <div>
-                  <div className="flex items-center gap-3 mb-4">
-                    <div className="w-9 h-9 rounded-full bg-gradient-to-tr from-amber-400 via-rose-500 to-purple-600 text-white font-bold flex items-center justify-center text-xs shrink-0">
-                      IG
-                    </div>
-                    <div>
-                      <h4 className="font-heading font-bold text-xs text-[var(--text-main)] leading-snug">
-                        {post.handle}
-                      </h4>
-                      <span className="text-[10px] text-[var(--text-subtle)]">{post.tag}</span>
-                    </div>
-                  </div>
-
-                  <div className="rounded-xl overflow-hidden border border-[var(--border-glass)] mb-4 aspect-[4/3] bg-black/20">
-                    <img src={post.image} alt="Instagram post" className="w-full h-full object-cover" />
-                  </div>
-
-                  <p className="text-xs text-[var(--text-muted)] leading-relaxed mb-4">
-                    {post.text}
-                  </p>
-                </div>
-
-                <a
-                  href={post.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-amber-500 hover:text-amber-400 transition pt-2"
-                >
-                  <span>Visa på Instagram</span>
                   <ExternalLink className="w-3.5 h-3.5" />
                 </a>
               </div>

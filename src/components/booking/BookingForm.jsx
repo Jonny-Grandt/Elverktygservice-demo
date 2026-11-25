@@ -145,17 +145,20 @@ export function BookingForm({ onToast }) {
                   className="w-full py-2.5 px-3.5 rounded-xl bg-[var(--bg-darker)] border border-[var(--border-glass)] text-xs sm:text-sm text-[var(--text-main)] focus:outline-none focus:border-amber-500 transition"
                 >
                   <option value="" disabled>Välj fabrikat...</option>
-                  <option value="Makita">Makita</option>
-                  <option value="Paslode">Paslode / Spit</option>
-                  <option value="DeWalt">DeWalt</option>
-                  <option value="Milwaukee">Milwaukee</option>
-                  <option value="Bosch">Bosch Professional</option>
-                  <option value="Festool">Festool</option>
-                  <option value="HiKOKI">HiKOKI / Hitachi</option>
-                  <option value="Fein">Fein</option>
                   <option value="Metabo">Metabo</option>
-                  <option value="Husqvarna">Husqvarna</option>
+                  <option value="Makita">Makita</option>
+                  <option value="Al-Ko">Al-Ko</option>
+                  <option value="Stiga">Stiga</option>
+                  <option value="Rupes">Rupes</option>
+                  <option value="Ryobi">Ryobi</option>
+                  <option value="HiKOKI">HiKOKI / Hitachi</option>
                   <option value="Mosquito Magnet">Mosquito Magnet</option>
+                  <option value="Paslode">Paslode / Spit</option>
+                  <option value="Senco">Senco</option>
+                  <option value="Bosch">Bosch Professional</option>
+                  <option value="Milwaukee">Milwaukee</option>
+                  <option value="Flex">Flex</option>
+                  <option value="DeWalt">DeWalt</option>
                   <option value="Annat märke">Annat märke</option>
                 </select>
               </div>

@@ -37,7 +37,7 @@ export function BrandModal({ brand, onClose }) {
 
         {/* Features List */}
         <h4 className="font-heading font-bold text-xs uppercase tracking-wider text-[var(--text-main)] mb-3">
-          Verkstadens Garanti & Tjänster:
+          {brand.isAuthorised ? 'Verkstadens Garanti & Tjänster:' : 'Verkstadens Service & Tjänster:'}
         </h4>
         <ul className="flex flex-col gap-2.5 mb-8">
           {brand.features.map((feature, idx) => (
