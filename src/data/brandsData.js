@@ -7,7 +7,6 @@ export const warrantyBrandsData = [
     desc: 'Vi utför auktoriserad garantiservice och reparationer för Metabo elverktyg, CAS-batterisystem, vinkelslipar och metallbearbetningsmaskiner.',
     features: [
       'Garantihantering med originaldelar från Metabo',
-      'Byte av Marathon-motorer, lager och kolborstsatser',
       'Elsäkerhetskontroll enligt EN 62841'
     ]
   },
@@ -56,7 +55,6 @@ export const warrantyBrandsData = [
     features: [
       'Garantireparationer med Rupes originalkomponenter',
       'Byte av lager, excentermekanismer och varvtalsreglering',
-      'Balanskontroll och elsäkerhetstest'
     ]
   },
   {

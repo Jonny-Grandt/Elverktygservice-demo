@@ -23,18 +23,6 @@ export function SocialSection() {
 
           <div className="flex items-center justify-center gap-3 mt-5">
             <a
-              href="https://www.facebook.com/Elverktygsservice"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 py-1.5 px-3.5 rounded-lg bg-[var(--bg-card)] border border-[var(--border-glass)] text-xs font-bold text-[var(--text-main)] hover:border-amber-500 hover:text-amber-500 transition"
-            >
-              <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H7.5v-3H10V9.5C10 7.01 11.49 5.65 13.75 5.65c1.08 0 2.25.19 2.25.19v2.47h-1.27c-1.23 0-1.62.77-1.62 1.56V12h2.78l-.44 3h-2.34v6.8c4.56-.93 8-4.96 8-9.8z" />
-              </svg>
-              <span>Besök Facebook</span>
-            </a>
-
-            <a
               href="https://www.instagram.com/elverktygsserviceijonkopingab?utm_source=ig_web_button_share_sheet&stkn=ZDNlZDc0MzIxNw=="
               target="_blank"
               rel="noopener noreferrer"
@@ -46,6 +34,18 @@ export function SocialSection() {
                 <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
               </svg>
               <span>Besök Instagram</span>
+            </a>
+
+            <a
+              href="https://www.facebook.com/Elverktygsservice"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 py-1.5 px-3.5 rounded-lg bg-[var(--bg-card)] border border-[var(--border-glass)] text-xs font-bold text-[var(--text-main)] hover:border-amber-500 hover:text-amber-500 transition"
+            >
+              <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H7.5v-3H10V9.5C10 7.01 11.49 5.65 13.75 5.65c1.08 0 2.25.19 2.25.19v2.47h-1.27c-1.23 0-1.62.77-1.62 1.56V12h2.78l-.44 3h-2.34v6.8c4.56-.93 8-4.96 8-9.8z" />
+              </svg>
+              <span>Besök Facebook</span>
             </a>
           </div>
         </div>
