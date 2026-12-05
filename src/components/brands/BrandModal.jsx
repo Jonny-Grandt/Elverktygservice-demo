@@ -36,17 +36,21 @@ export function BrandModal({ brand, onClose }) {
         </p>
 
         {/* Features List */}
-        <h4 className="font-heading font-bold text-xs uppercase tracking-wider text-[var(--text-main)] mb-3">
-          {brand.isAuthorised ? 'Verkstadens Garanti & Tjänster:' : 'Verkstadens Service & Tjänster:'}
-        </h4>
-        <ul className="flex flex-col gap-2.5 mb-8">
-          {brand.features.map((feature, idx) => (
-            <li key={idx} className="flex items-start gap-2.5 text-xs text-[var(--text-muted)]">
-              <CheckCircle className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-              <span>{feature}</span>
-            </li>
-          ))}
-        </ul>
+        {brand.features?.length > 0 && (
+          <>
+            <h4 className="font-heading font-bold text-xs uppercase tracking-wider text-[var(--text-main)] mb-3">
+              {brand.isAuthorised ? 'Verkstadens Garanti & Tjänster:' : 'Verkstadens Service & Tjänster:'}
+            </h4>
+            <ul className="flex flex-col gap-2.5 mb-8">
+              {brand.features.map((feature, idx) => (
+                <li key={idx} className="flex items-start gap-2.5 text-xs text-[var(--text-muted)]">
+                  <CheckCircle className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+                  <span>{feature}</span>
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
 
         {/* Action button */}
         <a

@@ -25,7 +25,7 @@ export function HeroSection() {
           </p>
 
           {/* Action buttons */}
-          <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 w-full sm:w-auto pt-2">
+          <div className="flex flex-col sm:flex-row items-stretch sm:items-center sm:justify-between gap-3.5 w-full max-w-lg pt-2">
             <a
               href="#inlamning"
               className="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 text-slate-950 font-heading font-bold text-base shadow-lg shadow-amber-500/25 hover:from-amber-400 hover:to-amber-500 hover:-translate-y-0.5 transition"
@@ -42,7 +42,7 @@ export function HeroSection() {
           </div>
 
           {/* Stats */}
-          <div className="grid grid-cols-3 gap-4 sm:gap-8 pt-6 border-t border-[var(--border-glass)] w-full max-w-lg">
+          <div className="grid grid-cols-2 gap-6 sm:gap-8 pt-6 border-t border-[var(--border-glass)] w-full max-w-lg text-center">
             <div>
               <div className="font-heading font-black text-2xl sm:text-3xl text-[var(--text-main)]">
                 25+ <span className="text-sm font-semibold text-amber-500">År</span>
@@ -54,12 +54,6 @@ export function HeroSection() {
                 10+ <span className="text-sm font-semibold text-amber-500">Märken</span>
               </div>
               <div className="text-xs text-[var(--text-subtle)] mt-0.5">Auktoriserade märken</div>
-            </div>
-            <div>
-              <div className="font-heading font-black text-2xl sm:text-3xl text-[var(--text-main)]">
-                48t <span className="text-sm font-semibold text-amber-500">Snitt</span>
-              </div>
-              <div className="text-xs text-[var(--text-subtle)] mt-0.5">Genomströmningstid</div>
             </div>
           </div>
         </div>
